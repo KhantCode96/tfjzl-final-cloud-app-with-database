@@ -1,0 +1,97 @@
+[
+{
+  "model": "onlinecourse.course",
+  "pk": 1,
+  "fields": {
+    "name": "Django Foundations",
+    "image": "course_images/django.png",
+    "description": "Build database-backed web applications.",
+    "pub_date": null,
+    "total_enrollment": 0,
+    "instructors": []
+  }
+},
+{
+  "model": "onlinecourse.lesson",
+  "pk": 1,
+  "fields": {
+    "title": "Models and data",
+    "order": 0,
+    "course": 1,
+    "content": "Define a model to represent a database record."
+  }
+},
+{
+  "model": "onlinecourse.lesson",
+  "pk": 2,
+  "fields": {
+    "title": "Routes and views",
+    "order": 1,
+    "course": 1,
+    "content": "Route incoming requests to views with URL patterns."
+  }
+},
+{
+  "model": "onlinecourse.question",
+  "pk": 1,
+  "fields": {
+    "course": 1,
+    "content": "Which component defines database fields?",
+    "grade": 1
+  }
+},
+{
+  "model": "onlinecourse.question",
+  "pk": 2,
+  "fields": {
+    "course": 1,
+    "content": "Which two components connect a URL to a response?",
+    "grade": 1
+  }
+},
+{
+  "model": "onlinecourse.choice",
+  "pk": 1,
+  "fields": {
+    "question": 1,
+    "content": "Model",
+    "is_correct": true
+  }
+},
+{
+  "model": "onlinecourse.choice",
+  "pk": 2,
+  "fields": {
+    "question": 1,
+    "content": "Template",
+    "is_correct": false
+  }
+},
+{
+  "model": "onlinecourse.choice",
+  "pk": 3,
+  "fields": {
+    "question": 2,
+    "content": "URL pattern",
+    "is_correct": true
+  }
+},
+{
+  "model": "onlinecourse.choice",
+  "pk": 4,
+  "fields": {
+    "question": 2,
+    "content": "View",
+    "is_correct": true
+  }
+},
+{
+  "model": "onlinecourse.choice",
+  "pk": 5,
+  "fields": {
+    "question": 2,
+    "content": "Migration",
+    "is_correct": false
+  }
+}
+]

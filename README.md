@@ -1,15 +1,17 @@
+# Online Course Assessment
 
-**General Notes**
+A Django course app with lessons, enrollment, multiple-choice exams, and individual exam results. Course administrators can edit questions, answer choices, and point values in Django admin.
 
-An `onlinecourse` app has already been provided in this repo upon which you will be adding a new assesement feature.
+## Run locally with Python 3.12
 
-- If you want to develop the final project on Theia hosted by [IBM Developer Skills Network](https://labs.cognitiveclass.ai/), you will need to create the same project structure on Theia workspace and save it everytime you close the browser
-- Or you could develop the final project locally by setting up your own Python runtime and IDE
-- Hints for the final project are left on source code files
-- You may choose any cloud platform for deployment (default is IBM Cloud Foundry)
-- Depends on your deployment, you may choose any SQL database Django supported such as SQLite3, PostgreSQL, and MySQL (default is SQLite3)
+```sh
+python -m pip install -r requirements.txt
+python manage.py migrate
+python manage.py loaddata mock_exam
+python manage.py createsuperuser
+python manage.py runserver
+```
 
-**ER Diagram**
-For your reference, we have prepared the ER diagram design for the new assesement feature.
+Load the sample fixture into a fresh database. Open http://127.0.0.1:8000/onlinecourse/ to register, enroll in Django Foundations, and submit the mock exam. Open http://127.0.0.1:8000/admin/ to manage the course.
 
-![Onlinecourse ER Diagram](https://github.com/ibm-developer-skills-network/final-cloud-app-with-database/blob/master/static/media/course_images/onlinecourse_app_er.png)
+Each question awards its full point value when the selected choices exactly match its correct choices. The mock exam passes at 80 percent. Results are accessible to the learner who submitted the attempt.
